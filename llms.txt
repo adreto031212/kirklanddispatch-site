@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in Kirkland](https://www.kirklanddispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Kirkland road closures this week](https://www.kirklanddispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Kirkland this weekend](https://www.kirklanddispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in Kirkland](https://www.kirklanddispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [Kirkland news](https://www.kirklanddispatch.com/news/): every story, newest first
 - [Reader asked](https://www.kirklanddispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.kirklanddispatch.com/standards/): publisher, sources, sponsors, corrections
